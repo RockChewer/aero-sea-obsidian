@@ -767,9 +767,13 @@ body {
   --cl-ic-templates: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cdefs%3E%3ClinearGradient id='p' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='1' stop-color='%23d6ebfa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M5.5 1.5h5l3 3v8h-8z' fill='%23cfe5f6' stroke='%234a87b8'/%3E%3Cpath d='M2.5 4.5h5l3 3v7h-8z' fill='url(%23p)' stroke='%234a87b8'/%3E%3Cpath d='M4 9.5h5M4 11.5h5' stroke='%237fb4dc'/%3E%3C/svg%3E");
   --cl-ic-terminal: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cdefs%3E%3ClinearGradient id='d' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%234a5d70'/%3E%3Cstop offset='1' stop-color='%2316212c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='1.5' y='2.5' width='13' height='11' rx='1.5' fill='url(%23d)' stroke='%230f1a24'/%3E%3Cpath d='M4 6l2.4 2L4 10M7.6 10.5H11' fill='none' stroke='%236ff08f' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='2.3' y='3.2' width='11.4' height='1.6' rx='.6' fill='%23fff' opacity='.2'/%3E%3C/svg%3E");
   --cl-ic-info: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cdefs%3E%3ClinearGradient id='i' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%238fd2ff'/%3E%3Cstop offset='1' stop-color='%231765b8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='8' cy='8' r='7' fill='url(%23i)' stroke='%230f4f8f'/%3E%3Cellipse cx='8' cy='4' rx='4.4' ry='2.2' fill='%23fff' opacity='.45'/%3E%3Ccircle cx='8' cy='4.9' r='1.2' fill='%23fff'/%3E%3Crect x='6.9' y='6.9' width='2.2' height='5.4' rx='1' fill='%23fff'/%3E%3C/svg%3E");
-  --cl-ic-question: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cdefs%3E%3ClinearGradient id='u' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%238ff0e2'/%3E%3Cstop offset='1' stop-color='%2313897c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='8' cy='8' r='7' fill='url(%23u)' stroke='%230b6a60'/%3E%3Cellipse cx='8' cy='4' rx='4.4' ry='2.2' fill='%23fff' opacity='.45'/%3E%3Cpath d='M5.9 6.1a2.2 2.1 0 1 1 3 2c-.8.4-.9.9-.9 1.6' fill='none' stroke='%23fff' stroke-width='1.7' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='12' r='1.1' fill='%23fff'/%3E%3C/svg%3E");
+  --cl-ic-question: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cdefs%3E%3ClinearGradient id='u' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23e0cfff'/%3E%3Cstop offset='1' stop-color='%237a52d6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='8' cy='8' r='7' fill='url(%23u)' stroke='%2355389e'/%3E%3Cellipse cx='8' cy='4' rx='4.4' ry='2.2' fill='%23fff' opacity='.45'/%3E%3Cpath d='M5.9 6.1a2.2 2.1 0 1 1 3 2c-.8.4-.9.9-.9 1.6' fill='none' stroke='%23fff' stroke-width='1.7' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='12' r='1.1' fill='%23fff'/%3E%3C/svg%3E");
   --cl-ic-warn: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cdefs%3E%3ClinearGradient id='w' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffe98a'/%3E%3Cstop offset='1' stop-color='%23f0a81e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M8 1.4 15 14H1z' fill='url(%23w)' stroke='%23a8670e' stroke-linejoin='round'/%3E%3Crect x='7' y='5.4' width='2' height='4.8' rx='1' fill='%233a2a08'/%3E%3Ccircle cx='8' cy='12' r='1.1' fill='%233a2a08'/%3E%3Cpath d='M8 3.2 5.6 7.4h4.8z' fill='%23fff' opacity='.45'/%3E%3C/svg%3E");
   --cl-ic-error: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cdefs%3E%3ClinearGradient id='x' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ff9a8a'/%3E%3Cstop offset='1' stop-color='%23c42c1c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='8' cy='8' r='7' fill='url(%23x)' stroke='%238e1d12'/%3E%3Cellipse cx='8' cy='4' rx='4.4' ry='2.2' fill='%23fff' opacity='.45'/%3E%3Cpath d='M5.4 5.4l5.2 5.2M10.6 5.4l-5.2 5.2' stroke='%23fff' stroke-width='1.9' stroke-linecap='round'/%3E%3C/svg%3E");
+  --cl-ic-abstract: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%238fd2ff'/%3E%3Cstop offset='1' stop-color='%231765b8'/%3E%3C/linearGradient%3E%3ClinearGradient id='c' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='0.5' stop-color='%23dde7ef'/%3E%3Cstop offset='0.51' stop-color='%23b4c3cf'/%3E%3Cstop offset='1' stop-color='%23e2eaf0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2.5' y='2.5' width='11' height='12.5' rx='1.8' fill='url(%23a)' stroke='%230f4f8f'/%3E%3Crect x='3.4' y='3.3' width='9.2' height='4.6' rx='1.2' fill='%23fff' opacity='.3'/%3E%3Crect x='5' y='1' width='6' height='3.2' rx='1' fill='url(%23c)' stroke='%2366788a' stroke-width='.8'/%3E%3Cpath d='M5 7.3h6M5 9.6h6M5 11.9h3.8' stroke='%23fff' stroke-width='1.3' stroke-linecap='round'/%3E%3C/svg%3E");
+  --cl-ic-tip: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cdefs%3E%3ClinearGradient id='b' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23fff6b8'/%3E%3Cstop offset='0.6' stop-color='%23ffd54a'/%3E%3Cstop offset='1' stop-color='%23f0a81e'/%3E%3C/linearGradient%3E%3ClinearGradient id='m' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='0.5' stop-color='%23cbd6df'/%3E%3Cstop offset='1' stop-color='%2394a4b2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M8 1.2a4.9 4.9 0 0 0-2.9 8.8c.6.5.9 1.1.9 1.8h4c0-.7.3-1.3.9-1.8A4.9 4.9 0 0 0 8 1.2z' fill='url(%23b)' stroke='%23a8670e' stroke-linejoin='round'/%3E%3Cellipse cx='6.6' cy='4.4' rx='2' ry='1.4' fill='%23fff' opacity='.7'/%3E%3Cpath d='M6.9 11.6V8.8L8 7.6l1.1 1.2v2.8' fill='none' stroke='%23b26a00' stroke-width='.8' stroke-linejoin='round'/%3E%3Crect x='5.8' y='11.6' width='4.4' height='3.4' rx='1' fill='url(%23m)' stroke='%2366788a' stroke-width='.7'/%3E%3Cpath d='M6 13.2h4' stroke='%237a8a99' stroke-width='.6'/%3E%3C/svg%3E");
+  --cl-ic-example: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cdefs%3E%3ClinearGradient id='e' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23d4c2ff'/%3E%3Cstop offset='1' stop-color='%236a4fc4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='8' cy='8' r='7' fill='url(%23e)' stroke='%234b3596'/%3E%3Cellipse cx='8' cy='4' rx='4.4' ry='2.2' fill='%23fff' opacity='.45'/%3E%3Ccircle cx='5' cy='5.6' r='.95' fill='%23fff'/%3E%3Ccircle cx='5' cy='8.2' r='.95' fill='%23fff'/%3E%3Ccircle cx='5' cy='10.8' r='.95' fill='%23fff'/%3E%3Cpath d='M7 5.6h4.4M7 8.2h4.4M7 10.8h4.4' stroke='%23fff' stroke-width='1.3' stroke-linecap='round'/%3E%3C/svg%3E");
+  --cl-ic-failure: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cdefs%3E%3ClinearGradient id='f' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ff9a8a'/%3E%3Cstop offset='1' stop-color='%23c42c1c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='1.2' y='1.2' width='13.6' height='13.6' rx='3.4' fill='url(%23f)' stroke='%238e1d12'/%3E%3Crect x='2.4' y='2' width='11.2' height='5.4' rx='2.4' fill='%23fff' opacity='.4'/%3E%3Cpath d='M5.3 5.3l5.4 5.4M10.7 5.3l-5.4 5.4' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
   --cl-ic-w-min: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 11.5h8' fill='none' stroke='%230a2c52' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round' opacity='.35'/%3E%3Cpath d='M4 11.5h8' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   --cl-ic-w-max: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 4.5h8v7H4z' fill='none' stroke='%230a2c52' stroke-width='3.0' stroke-linecap='round' stroke-linejoin='round' opacity='.35'/%3E%3Cpath d='M4 4.5h8v7H4z' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   --cl-ic-w-restore: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M6 3.5h6.5v5.5M3.5 6h6.5v6H3.5z' fill='none' stroke='%230a2c52' stroke-width='2.9' stroke-linecap='round' stroke-linejoin='round' opacity='.35'/%3E%3Cpath d='M6 3.5h6.5v5.5M3.5 6h6.5v6H3.5z' fill='none' stroke='%23fff' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
@@ -990,7 +994,7 @@ button[disabled]:not(.clickable-icon):not(.modal-header-button):disabled:not(#cl
 .theme-dark {
   --cl-frost: rgba(90, 150, 210, 0.12);
   --cl-hover-glass: linear-gradient(rgba(170, 220, 255, 0.35), rgba(120, 185, 235, 0.18) 49%, rgba(60, 130, 190, 0.22) 51%, rgba(90, 160, 215, 0.3));
-  --cl-strip: linear-gradient(#3a77a8 0%, #2c6799 49%, #1a5287 51%, #2a6599 100%);
+  --cl-strip: linear-gradient(#2f6a9a 0%, #235c8c 49%, #154a7d 51%, #22598c 100%);
   --cl-frame: linear-gradient(#2a5f8e, #133a62);
   --cl-glow: 0 0 0 1px rgba(80, 160, 230, 0.5), 0 4px 16px rgba(0, 10, 30, 0.6), 0 0 12px rgba(80, 170, 240, 0.18);
 }
@@ -1099,20 +1103,20 @@ body:not(.is-mobile) .status-bar:not(#cl) {
 
 /* --- photo frames --- */
 :where(body:not(.cl-img-thin):not(.cl-img-none)) .markdown-rendered img:not(.emoji):not([width="16"]):not([width="32"]):not(#cl),
-:where(body:not(.cl-img-thin):not(.cl-img-none)) .markdown-source-view img:not(.emoji):not(#cl) {
+:where(body:not(.cl-img-thin):not(.cl-img-none)) .markdown-source-view img:not(.emoji):not(.cm-widgetBuffer):not(#cl) {
   padding: 5px;
   border-radius: 10px;
   background: var(--cl-frame);
   box-shadow: var(--cl-glow), inset 0 1px var(--cl-shine);
 }
 :where(body.cl-img-thin) .markdown-rendered img:not(.emoji):not([width="16"]):not([width="32"]):not(#cl),
-:where(body.cl-img-thin) .markdown-source-view img:not(.emoji):not(#cl) {
+:where(body.cl-img-thin) .markdown-source-view img:not(.emoji):not(.cm-widgetBuffer):not(#cl) {
   border: 1px solid var(--cl-edge);
   border-radius: 6px;
 }
 /* images in callouts */
 :where(body:not(.cl-img-thin):not(.cl-img-none)) .markdown-rendered .callout-content img:not(.emoji):not([width="16"]):not([width="32"]):not(#cl),
-:where(body:not(.cl-img-thin):not(.cl-img-none)) .markdown-source-view .callout-content img:not(.emoji):not(#cl) {
+:where(body:not(.cl-img-thin):not(.cl-img-none)) .markdown-source-view .callout-content img:not(.emoji):not(.cm-widgetBuffer):not(#cl) {
   padding: 0;
   border: 1px solid var(--cl-edge);
   border-radius: 6px;
@@ -1254,7 +1258,7 @@ button:not(.clickable-icon):not(.modal-header-button):not(:disabled):hover:not(#
   border-color: var(--cl-edge);
 }
 /* main button */
-button.mod-cta:not(.clickable-icon):not(.modal-header-button):not(:disabled):hover:not(#cl) { filter: brightness(1.1); }
+button.mod-cta:not(.clickable-icon):not(.modal-header-button):not(:disabled):hover:not(#cl) { filter: brightness(1.04); }
 button.mod-warning:not(.clickable-icon):not(.modal-header-button):not(:disabled):hover:not(#cl),
 button.mod-destructive.mod-cta:not(.clickable-icon):not(.modal-header-button):not(:disabled):hover:not(#cl) {
   filter: brightness(1.1);
@@ -1341,3 +1345,35 @@ body:not(.is-mobile) .mod-sidedock .workspace-tab-header:not(.is-active):hover .
 /* dark settings list hover */
 .theme-dark:not(.is-phone) .vertical-tab-nav-item:not(.is-active):hover:not(#cl),
 .theme-dark:not(.is-phone) .vertical-tab-nav-item:not(.is-active):hover:not(#cl) .vertical-tab-nav-item-icon { color: #ffffff; }
+
+/* --- tip, abstract and important match note; question uses example purple --- */
+body { --callout-tip: var(--callout-default); --callout-summary: var(--callout-default); --callout-important: var(--callout-default); --callout-question: var(--callout-example); }
+
+/* --- glossy signs: abstract, tip, example, failure --- */
+.callout:is([data-callout="abstract"], [data-callout="summary"], [data-callout="tldr"],
+  [data-callout="tip"], [data-callout="hint"], [data-callout="important"],
+  [data-callout="example"],
+  [data-callout="failure"], [data-callout="fail"], [data-callout="missing"]) .callout-icon:not(#cl) {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  align-self: center;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 18px 18px;
+}
+.callout:is([data-callout="abstract"], [data-callout="summary"], [data-callout="tldr"],
+  [data-callout="tip"], [data-callout="hint"], [data-callout="important"],
+  [data-callout="example"],
+  [data-callout="failure"], [data-callout="fail"], [data-callout="missing"]) .callout-icon .svg-icon { display: none; }
+.callout:is([data-callout="abstract"], [data-callout="summary"], [data-callout="tldr"]) .callout-icon:not(#cl) { background-image: var(--cl-ic-abstract); }
+.callout:is([data-callout="tip"], [data-callout="hint"], [data-callout="important"]) .callout-icon:not(#cl) { background-image: var(--cl-ic-tip); }
+.callout[data-callout="example"] .callout-icon:not(#cl) { background-image: var(--cl-ic-example); }
+.callout:is([data-callout="failure"], [data-callout="fail"], [data-callout="missing"]) .callout-icon:not(#cl) { background-image: var(--cl-ic-failure); }
+
+/* --- Spaced Repetition decks: narrower close button so it clears the header --- */
+body:not(.is-mobile) #sr-modal-view .modal-close-button:not(#cl) { width: 24px; }
+
+/* --- Properties: blue keyboard focus ring --- */
+.metadata-property:focus-visible:not(#cl),
+.metadata-property:focus-within:not(#cl) { box-shadow: 0 0 0 2px var(--cl-focus); border-radius: 4px; }

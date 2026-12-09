@@ -13,7 +13,7 @@ A glossy glass-and-water Obsidian theme. Light mode is sky and bubbles, dark mod
 - **Glass over water:** sidebars, tab bar and popups are frosted glass over a sky-and-bubbles wallpaper (light) or an underwater one (dark). Each note is a clear pane set into the glass.
 - **Gel controls:** blue gel buttons, gel window buttons (blue minimize and maximize, red close), bubble radio buttons, glossy toggles and sliders, gel progress bars and glass scrollbars with arrow caps.
 - **Glossy icons:** each file type in the file list has its own icon (notes, HTML, PDF, images, audio, video, canvas and bases), open folders show an open folder, and the sidebar tabs and ribbon use glossy icons too.
-- **Callouts:** small glass windows with a title bar coloured by type, and shiny orb icons for info, question, warning and danger.
+- **Callouts:** small glass windows with a title bar coloured by type, and glossy icons for info, abstract, tip, question, example, warning, failure and danger. Tip and abstract are blue like note; question is purple like example.
 - **Code windows:** code blocks are little glass windows with a glossy top strip holding the copy button, in reading and editing view.
 - **Photo frames:** images sit in a white glass mat with rounded corners and a soft glow; images in callouts get a thin edge.
 - **Hover:** everything you can click lights up a little with a soft glow, and pressed buttons sink in.
@@ -46,8 +46,8 @@ A glossy glass-and-water Obsidian theme. Light mode is sky and bubbles, dark mod
 - **Accent color:** the theme uses its own aqua blues.
 - **Fonts:** Verdana by name, with DejaVu Sans as the Linux fallback. No fonts are embedded in this theme.
 - **Plugins:** Kanban, Calendar, Tasks, Dataview, Omnisearch, Admonition, Linter, Style Settings, Templater, Hover Editor, Editing Toolbar, Spaced Repetition, Git, File Explorer Note Count, Better Word Count and Dragger are styled to match.
-- **Tested and used on:** Desktop Linux Mint and iOS (iPhone).
-    - *Windows, macOS and Android should work but haven't been tested.*
+- **Tested and used on:** Desktop Linux Mint, Windows 11 and iOS (iPhone).
+    - *macOS and Android should work but haven't been tested.*
 
 ## Install
 
