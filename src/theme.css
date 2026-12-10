@@ -1377,3 +1377,13 @@ body:not(.is-mobile) #sr-modal-view .modal-close-button:not(#cl) { width: 24px; 
 /* --- Properties: blue keyboard focus ring --- */
 .metadata-property:focus-visible:not(#cl),
 .metadata-property:focus-within:not(#cl) { box-shadow: 0 0 0 2px var(--cl-focus); border-radius: 4px; }
+
+/* --- Kanban: visible side edges on lane title bars --- */
+.theme-light .kanban-plugin__lane-header-wrapper:not(#cl) { box-shadow: inset 1px 0 rgba(30, 100, 165, 0.45), inset -1px 0 rgba(30, 100, 165, 0.45), inset 0 1px rgba(255, 255, 255, 0.6); }
+.theme-dark .kanban-plugin__lane-header-wrapper:not(#cl) { box-shadow: inset 1px 0 rgba(150, 210, 255, 0.5), inset -1px 0 rgba(150, 210, 255, 0.5), inset 0 1px rgba(255, 255, 255, 0.18); }
+
+/* --- bold text in a selected suggestion uses the selection ink --- */
+.suggestion-item.is-selected :is(b, strong):not(#cl) { color: inherit; }
+
+/* --- iPad: top-right note buttons stay plain, as in Obsidian --- */
+body.is-tablet .view-actions.mod-raised:not(.search-input-container):not(#cl) { background: none; border: none; box-shadow: none; }
