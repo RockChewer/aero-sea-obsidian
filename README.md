@@ -17,6 +17,7 @@ A glossy glass-and-water Obsidian theme. Light mode is sky and bubbles, dark mod
 - **Code windows:** code blocks are little glass windows with a glossy top strip holding the copy button, in reading and editing view.
 - **Photo frames:** images sit in a white glass mat with rounded corners and a soft glow; images in callouts get a thin edge.
 - **Hover:** everything you can click lights up a little with a soft glow, and pressed buttons sink in.
+- **Animations:** windows, menus, the search bar, page previews and notices fade or slide in over a quarter of a second when they open; closing stays instant. They are off when your system asks for reduced motion.
 - **Status bar:** a full-width glass strip along the bottom, so it never covers the end of a scrollbar.
 - **Checkboxes:** glossy boxes, plus icons for `[/]` `[-]` `[>]` `[<]` `[!]` `[?]` `[*]` `[i]`.
 - **Bases and Canvas:** group bars, glossy card title strips and glass canvas cards.
@@ -42,7 +43,7 @@ A glossy glass-and-water Obsidian theme. Light mode is sky and bubbles, dark mod
 
 ## Notes
 
-- **Style Settings:** with the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin you can turn off the file-type icons, the glossy sidebar and ribbon icons, or the code windows, and pick glass, thin or no image frames. Without the plugin everything stays on.
+- **Style Settings:** with the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin you can turn off the file-type icons, the glossy sidebar and ribbon icons, the code windows, the glossy callout icons, the bubbles or the animations, use a plain background, and pick glass, thin or no image frames. Without the plugin everything stays on.
 - **Accent color:** the theme uses its own aqua blues.
 - **Fonts:** Verdana by name, with DejaVu Sans as the Linux fallback. No fonts are embedded in this theme.
 - **Plugins:** Kanban, Calendar, Tasks, Dataview, Omnisearch, Admonition, Linter, Style Settings, Templater, Hover Editor, Editing Toolbar, Spaced Repetition, Git, File Explorer Note Count, Better Word Count and Dragger are styled to match.

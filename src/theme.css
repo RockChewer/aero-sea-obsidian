@@ -31,6 +31,30 @@ settings:
         type: class-toggle
         default: false
     -
+        id: cl-no-callout-icons
+        title: Turn off glossy callout icons
+        description: Callouts use Obsidian's own line icons in each callout's colour.
+        type: class-toggle
+        default: false
+    -
+        id: cl-no-bubbles
+        title: Turn off the bubbles
+        description: The sky and water background stays, without the bubble pattern.
+        type: class-toggle
+        default: false
+    -
+        id: cl-plain-bg
+        title: Plain background
+        description: A flat colour behind the glass panes in place of the sky and water picture.
+        type: class-toggle
+        default: false
+    -
+        id: cl-no-anim
+        title: Turn off animations
+        description: Windows, menus, the search bar and notices appear at once instead of fading in. They are also off when your system asks for reduced motion.
+        type: class-toggle
+        default: false
+    -
         id: cl-image-frame
         title: Image frames
         type: class-select
@@ -1372,7 +1396,7 @@ body { --callout-tip: var(--callout-default); --callout-summary: var(--callout-d
 .callout:is([data-callout="failure"], [data-callout="fail"], [data-callout="missing"]) .callout-icon:not(#cl) { background-image: var(--cl-ic-failure); }
 
 /* --- Spaced Repetition decks: narrower close button so it clears the header --- */
-body:not(.is-mobile) #sr-modal-view .modal-close-button:not(#cl) { width: 24px; }
+body:not(.is-mobile) #sr-modal-view > :is(.modal-close-button, .modal-header-button):not(#cl) { width: 24px; }
 
 /* --- Properties: blue keyboard focus ring --- */
 .metadata-property:focus-visible:not(#cl),
@@ -1387,3 +1411,47 @@ body:not(.is-mobile) #sr-modal-view .modal-close-button:not(#cl) { width: 24px; 
 
 /* --- iPad: top-right note buttons stay plain, as in Obsidian --- */
 body.is-tablet .view-actions.mod-raised:not(.search-input-container):not(#cl) { background: none; border: none; box-shadow: none; }
+
+/* --- settings: close button clears the scrollbar --- */
+body:not(.is-mobile) .modal.mod-settings > .modal-header-button:not(#cl) { inset-inline-end: 24px; }
+
+/* --- title-bar buttons (File Recovery's Copy and Restore) stay clear of the wider close button --- */
+body:not(.is-mobile) .modal .modal-setting-titlebar:not(#cl) { padding-inline-end: 56px; }
+body:not(.is-mobile) .modal.mod-settings .modal-setting-titlebar:not(#cl) { padding-inline-end: 68px; }
+
+/* --- Style Settings: turn off glossy callout icons --- */
+body.cl-no-callout-icons .callout .callout-icon:not(#cl):not(#cl) { width: auto; height: auto; flex: 0 0 auto; align-self: auto; background: none; }
+body.cl-no-callout-icons .callout .callout-icon .svg-icon:not(#cl) { display: block; }
+
+/* --- Style Settings: turn off the bubbles --- */
+body.cl-no-bubbles { --cl-bubbles: none; }
+
+/* --- Style Settings: plain background --- */
+body.cl-plain-bg.theme-light { --cl-wall: #cfe5f5; }
+body.cl-plain-bg.theme-dark { --cl-wall: #0a1f39; }
+
+/* --- opening animations (0.25s; off with the switch or reduced motion; closing stays instant) --- */
+@keyframes cl-in-pop { from { opacity: 0; transform: scale(0.96); } to { opacity: 1; transform: none; } }
+@keyframes cl-in-fade { from { opacity: 0; } }
+@keyframes cl-in-drop { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+@keyframes cl-in-side { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+body { --cl-anim-time: 0.25s; --cl-anim-ease: cubic-bezier(0.2, 0.8, 0.2, 1); }
+/* windows: settings, file recovery, plugin windows */
+body:not(.is-mobile):not(.cl-no-anim) .modal-container > .modal { animation: cl-in-pop var(--cl-anim-time) var(--cl-anim-ease); }
+body:not(.is-mobile):not(.cl-no-anim) .modal-container > .modal-bg { animation: cl-in-fade var(--cl-anim-time) ease-out; }
+/* search bar (Ctrl+F) */
+body:not(.is-mobile):not(.cl-no-anim) .document-search-container { animation: cl-in-drop var(--cl-anim-time) var(--cl-anim-ease); }
+/* command palette and quick switcher */
+body:not(.is-mobile):not(.cl-no-anim) .modal-container > .prompt { animation: cl-in-drop var(--cl-anim-time) var(--cl-anim-ease); }
+/* right-click menus and suggestion lists */
+body:not(.is-mobile):not(.cl-no-anim) :is(.menu, .suggestion-container) { animation: cl-in-pop var(--cl-anim-time) var(--cl-anim-ease); transform-origin: top left; }
+/* page previews and tooltips */
+body:not(.is-mobile):not(.cl-no-anim) :is(.popover.hover-popover, .tooltip) { animation: cl-in-fade var(--cl-anim-time) ease-out; }
+/* notices */
+body:not(.is-mobile):not(.cl-no-anim) .notice { animation: cl-in-side var(--cl-anim-time) var(--cl-anim-ease); }
+@media (prefers-reduced-motion: reduce) {
+  body .modal-container > :is(.modal, .modal-bg, .prompt):not(#cl), body :is(.document-search-container, .menu, .suggestion-container, .popover.hover-popover, .tooltip, .notice):not(#cl) { animation: none; }
+}
+
+/* --- keyboard focus rings use the theme's blue (settings rows, toggles, buttons, menus) --- */
+body { --background-modifier-border-focus: var(--cl-focus); }
