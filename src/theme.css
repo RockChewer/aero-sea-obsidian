@@ -1455,3 +1455,11 @@ body:not(.is-mobile):not(.cl-no-anim) .notice { animation: cl-in-side var(--cl-a
 
 /* --- keyboard focus rings use the theme's blue (settings rows, toggles, buttons, menus) --- */
 body { --background-modifier-border-focus: var(--cl-focus); }
+
+/* --- rounded corners: vault bar, left panel and note card (desktop) --- */
+body:not(.is-mobile):not(#cl) .workspace-sidedock-vault-profile { border: 1px solid var(--cl-line); border-width: 1px 1px 0 0; border-radius: 0 14px 0 0; }
+body:not(.is-mobile):not(#cl) .mod-root .workspace-leaf-content { border-radius: 0 10px 10px 10px; }
+body:not(.is-mobile):not(#cl) .workspace-sidedock-vault-profile { position: relative; }
+body:not(.is-mobile) .workspace-sidedock-vault-profile:not(#cl)::before { content: ""; position: absolute; top: -1px; right: -1px; width: 14px; height: 14px; pointer-events: none; background: radial-gradient(circle at 0 100%, transparent 14px, var(--cl-glass-end) 14.6px); }
+body.theme-light { --cl-glass-end: rgba(190,224,245,.62); }
+body.theme-dark { --cl-glass-end: rgba(9,40,76,.70); }
