@@ -460,7 +460,8 @@ input[type="checkbox"]:focus-visible, .checkbox-container:focus-within { outline
 .bases-view .bases-thead .bases-table-header { background: transparent; color: var(--cl-ink); font-weight: 600; }
 .bases-view .bases-thead .bases-table-header :is(.bases-table-header-name, .bases-table-header-icon) { color: var(--cl-ink); }
 .bases-view .bases-tbody .bases-td { border-color: var(--cl-line); }
-.bases-view .bases-tbody .bases-tr:nth-child(even) .bases-td { background: var(--cl-page2); }
+.bases-view .bases-tbody { background-image: repeating-linear-gradient(to bottom, var(--cl-page) 0 var(--bases-table-row-height), var(--cl-page2) var(--bases-table-row-height) calc(var(--bases-table-row-height) * 2)); }
+.bases-view .bases-tbody :is(.bases-tr, .bases-td) { background-color: transparent; }
 .bases-cards-item { background: var(--cl-solid); border: 1px solid var(--cl-edge); border-radius: 9px; box-shadow: var(--cl-rim), 0 1px 5px rgba(0,40,80,.18); }
 .bases-cards-item:hover { box-shadow: var(--cl-rim), var(--cl-shadow); }
 .canvas-node:not(.canvas-node-group) .canvas-node-container { border-radius: 9px; }
@@ -1201,3 +1202,4 @@ body:not(.is-mobile):not(#cl) .workspace-sidedock-vault-profile { position: rela
 body:not(.is-mobile) .workspace-sidedock-vault-profile:not(#cl)::before { content: ""; position: absolute; top: -1px; right: -1px; width: 14px; height: 14px; pointer-events: none; background: radial-gradient(circle at 0 100%, transparent 14px, var(--cl-glass-end) 14.6px); }
 body.theme-light { --cl-glass-end: rgba(190,224,245,.62); }
 body.theme-dark { --cl-glass-end: rgba(9,40,76,.70); }
+.metadata-property-value:not([data-property-type="tags"]) .multi-select-pill:not(#cl) { --pill-padding-x: 8px; }
