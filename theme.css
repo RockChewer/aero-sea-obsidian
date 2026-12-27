@@ -1203,3 +1203,20 @@ body:not(.is-mobile) .workspace-sidedock-vault-profile:not(#cl)::before { conten
 body.theme-light { --cl-glass-end: rgba(190,224,245,.62); }
 body.theme-dark { --cl-glass-end: rgba(9,40,76,.70); }
 .metadata-property-value:not([data-property-type="tags"]) .multi-select-pill:not(#cl) { --pill-padding-x: 8px; }
+.theme-light, .theme-dark { --notice-background: var(--cl-page2); --notice-color: var(--cl-ink); --date-picker-day-selected-background: #1a70b5; }
+.mod-macos:not(.is-mobile) .sidebar-toggle-button.mod-secondary:not(#cl) { background-color: transparent; }
+.mod-macos:not(.is-mobile) .mod-right-split .mod-top-right-space .workspace-tab-header-container-inner { animation: cl-mac-side 160ms linear; }
+.mod-macos:not(.is-mobile) .mod-right-split.is-sidedock-collapsed .mod-top-right-space .workspace-tab-header-container-inner { animation: none; opacity: 0; }
+@keyframes cl-mac-side { 0%, 45% { opacity: 0; } 100% { opacity: 1; } }
+body:not(.is-mobile) .mod-sidedock :is(.search-result .tree-item-flair, .pane-empty, .search-empty-state):not(#cl) { color: var(--cl-ink); }
+body.theme-dark:not(.is-mobile) .search-results-info:not(#cl) * { color: var(--cl-ink); }
+.bases-view .summary-function-value:not(#cl) { color: var(--cl-ink); }
+.suggestion-item.is-selected .suggestion-highlight:not(#cl) { color: var(--cl-sel-ink); }
+body.theme-light { --graph-line: #a9cde4; --canvas-color: #7fb0d2; }
+body.theme-dark { --graph-line: #2f6695; --canvas-color: #4f8fbf; }
+.mod-rtl :is(.nav-folder-title-content, .nav-file-title-content)::before { margin-inline: 5px; }
+body:not(.is-mobile) { --slider-track-height: 6px; }
+input[type="range"].slider:not(#cl) { background: linear-gradient(to var(--inset-end, right), #2b8bd4 var(--slider-fill-position, 0%), transparent var(--slider-fill-position, 0%)), linear-gradient(#9fb2c2, #e6edf3); }
+.theme-dark input[type="range"].slider:not(#cl) { background: linear-gradient(to var(--inset-end, right), #6fc3f7 var(--slider-fill-position, 0%), transparent var(--slider-fill-position, 0%)), linear-gradient(#06182d, #1b4069); }
+.popover.hover-editor .popover-title:not(#cl) { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 30px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 30px), transparent); }
+.popover.hover-editor .popover-title:not(#cl)::after { background: none; }

@@ -47,8 +47,6 @@ A glossy glass-and-water Obsidian theme. Light mode is sky and bubbles, dark mod
 - **Accent color:** the theme uses its own aqua blues.
 - **Fonts:** Verdana by name, with DejaVu Sans as the Linux fallback. No fonts are embedded in this theme.
 - **Plugins:** Kanban, Calendar, Tasks, Dataview, Omnisearch, Admonition, Linter, Style Settings, Templater, Hover Editor, Editing Toolbar, Spaced Repetition, Git, File Explorer Note Count, Better Word Count and Dragger are styled to match.
-- **Tested and used on:** Desktop Linux Mint, Windows 11 and iOS (iPhone).
-    - *macOS and Android should work but haven't been tested.*
 
 ## Install
 
