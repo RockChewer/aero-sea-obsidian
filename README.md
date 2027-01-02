@@ -21,7 +21,7 @@ A glossy glass-and-water Obsidian theme. Light mode is sky and bubbles, dark mod
 - **Status bar:** a full-width glass strip along the bottom, so it never covers the end of a scrollbar.
 - **Checkboxes:** glossy boxes, plus icons for `[/]` `[-]` `[>]` `[<]` `[!]` `[?]` `[*]` `[i]`.
 - **Bases and Canvas:** group bars, glossy card title strips and glass canvas cards.
-- **Mobile built in:** on iPhone and iPad the floating buttons are pale glass pills, wide tables scroll sideways, and long words in narrow callouts wrap instead of being cut off.
+- **Mobile built in:** on iPhone and iPad the sky and water show behind the sidebars, the floating buttons are pale glass pills, wide tables scroll sideways, and long words in narrow callouts wrap instead of being cut off.
 
 ## Screenshots
 
@@ -43,7 +43,7 @@ A glossy glass-and-water Obsidian theme. Light mode is sky and bubbles, dark mod
 
 ## Notes
 
-- **Style Settings:** with the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin you can turn off the file-type icons, the glossy sidebar and ribbon icons, the code windows, the glossy callout icons, the bubbles or the animations, use a plain background, and pick glass, thin or no image frames. Without the plugin everything stays on.
+- **Style Settings:** with the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin you can turn off the file-type icons, the glossy sidebar and ribbon icons, the code windows, the glossy callout icons, the bubbles, the sidebar picture on phones and tablets or the animations, use a plain background, and pick glass, thin or no image frames. Without the plugin everything stays on.
 - **Accent color:** the theme uses its own aqua blues.
 - **Fonts:** Verdana by name, with DejaVu Sans as the Linux fallback. No fonts are embedded in this theme.
 - **Plugins:** Kanban, Calendar, Tasks, Dataview, Omnisearch, Admonition, Linter, Style Settings, Templater, Hover Editor, Editing Toolbar, Spaced Repetition, Git, File Explorer Note Count, Better Word Count and Dragger are styled to match.

@@ -47,6 +47,12 @@ settings:
         type: class-toggle
         default: false
     -
+        id: cl-no-mobile-scene
+        title: Turn off the sidebar picture on phones and tablets
+        description: The phone and tablet sidebars go back to a plain colour instead of the sky and water picture.
+        type: class-toggle
+        default: false
+    -
         id: cl-no-anim
         title: Turn off animations
         description: Windows, menus, the search bar and notices appear at once instead of fading in. They are also off when your system asks for reduced motion.
@@ -1220,3 +1226,14 @@ input[type="range"].slider:not(#cl) { background: linear-gradient(to var(--inset
 .theme-dark input[type="range"].slider:not(#cl) { background: linear-gradient(to var(--inset-end, right), #6fc3f7 var(--slider-fill-position, 0%), transparent var(--slider-fill-position, 0%)), linear-gradient(#06182d, #1b4069); }
 .popover.hover-editor .popover-title:not(#cl) { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 30px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 30px), transparent); }
 .popover.hover-editor .popover-title:not(#cl)::after { background: none; }
+body.is-mobile:not(.cl-no-mobile-scene) .workspace-drawer { --text-faint: var(--cl-ink); --text-muted: var(--cl-ink); --icon-color: var(--cl-ink); --nav-heading-color-collapsed: var(--cl-ink); --nav-heading-color-collapsed-hover: var(--cl-ink); --nav-item-children-indentation-guide-color: var(--cl-edge); }
+body.is-mobile:not(.cl-no-mobile-scene) .workspace-drawer :is(.workspace-drawer-inner, .workspace-drawer-active-tab-container, .workspace-leaf, .workspace-leaf-content, .view-content, .nav-buttons-container):not(#cl) { background: transparent; }
+body.is-mobile:not(.cl-no-mobile-scene) .workspace-drawer :is(.workspace-leaf-content, .nav-buttons-container):not(#cl)::after { background: none; }
+body.is-mobile:not(.cl-no-mobile-scene) .workspace-drawer :is(.workspace-drawer-tab-select .workspace-tab-header-inner, .workspace-drawer-tab-menu):not(#cl) { background: var(--cl-silver); box-shadow: inset 0 0 0 1px var(--cl-edge); }
+body.is-mobile:not(.cl-no-mobile-scene) .workspace-drawer-tab-options-list:not(#cl) { background: var(--cl-page2); box-shadow: inset 0 0 0 1px var(--cl-edge); }
+body.is-mobile.is-floating-nav:not(.cl-no-mobile-scene) .workspace-drawer .workspace-leaf-content:not(#cl) { -webkit-mask-image: linear-gradient(to top, transparent, #000 32px); mask-image: linear-gradient(to top, transparent, #000 32px); }
+.suggestion-item.is-selected :is(.search-suggest-info-text, .suggestion-note, .suggestion-aux, .search-suggest-icon):not(#cl) { color: var(--cl-sel-ink); }
+.canvas-node-content.markdown-embed:not(#cl) { border-radius: 0; }
+body:not(.is-mobile) .mod-root .workspace-leaf-content[data-type="canvas"]:not(#cl) { overflow: visible; }
+body:not(.is-mobile) .mod-root .workspace-leaf-content[data-type="canvas"] :is(.view-content, .canvas-wrapper):not(#cl) { background-color: transparent; }
+body:not(.is-mobile) .mod-root .workspace-leaf-content[data-type="canvas"] > .view-header:not(#cl) { border-top-right-radius: 9px; }
